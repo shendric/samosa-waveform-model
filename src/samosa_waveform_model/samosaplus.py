@@ -449,6 +449,7 @@ class SAMOSAWaveformModel(object):
         # f1: first order term of the SAMOSA SAR return waveform model
         f1 = self.model_term_lut.get(order=1, xi=xi, z=z)
 
+        # term in brackets in equation 3.15 of Dinardo 2020
         f = (f0 + sigma_z / p["lg"] * t_kappa * gl * sigma_s * f1)
 
         # Compute the delay doppler map (ddm)
